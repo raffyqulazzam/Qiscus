@@ -1,0 +1,66 @@
+[
+    {
+        "id": 885517,
+        "type": "image",
+        "message": "Ini bukti pembayarannya",
+        "sender": "customer@mail.com",
+        "payload": {
+            "url": "https://picsum.photos/id/1/600/400",
+            "file_name": "bukti_transfer.jpg",
+            "caption": "Bukti transfer via mobile banking"
+        }
+    },
+    {
+        "id": 885518,
+        "type": "text",
+        "message": "Terima kasih, bukti pembayarannya sudah saya terima. Mohon tunggu sebentar ya.",
+        "sender": "agent@mail.com"
+    },
+    {
+        "id": 885519,
+        "type": "image",
+        "message": "Berikut screenshot konfirmasi dari sistem kami",
+        "sender": "agent@mail.com",
+        "payload": {
+            "url": "https://picsum.photos/id/60/600/400",
+            "file_name": "konfirmasi_sistem.png",
+            "caption": "Pembayaran berhasil diverifikasi"
+        }
+    },
+    {
+        "id": 885520,
+        "type": "text",
+        "message": "Untuk kendala upload di aplikasi, coba ikuti tutorial ini",
+        "sender": "agent@mail.com"
+    },
+    {
+        "id": 885521,
+        "type": "video",
+        "message": "",
+        "sender": "agent@mail.com",
+        "payload": {
+            "url": "https://www.w3schools.com/html/mov_bbb.mp4",
+            "file_name": "tutorial_upload.mp4",
+            "caption": "Tutorial upload bukti pembayaran",
+            "thumbnail_url": "https://picsum.photos/id/180/600/400"
+        }
+    },
+    {
+        "id": 885522,
+        "type": "text",
+        "message": "Terima kasih untuk videonya, sangat membantu!",
+        "sender": "customer@mail.com"
+    },
+    {
+        "id": 885524,
+        "type": "text",
+        "message": "Sama-sama, senang bisa membantu. Ada lagi yang bisa dibantu?",
+        "sender": "agent@mail.com"
+    },
+    {
+        "id": 885525,
+        "type": "text",
+        "message": "Tidak ada, terima kasih. Selamat malam 🙏",
+        "sender": "customer@mail.com"
+    }
+]
